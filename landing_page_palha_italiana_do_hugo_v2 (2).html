@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Palha Italiana do Hugo — Oferta de Lançamento por R$ 32,90</title>
+  <style>
+    :root {
+      --creme: #F7F0E4;
+      --bege: #EDE0C8;
+      --mostarda: #E0A800;
+      --laranja: #E85D04;
+      --laranja-hover: #C44A00;
+      --azul: #142D3B;
+      --azul-med: #1F4457;
+      --cinza-texto: #333B40;
+      --cinza-suave: #566066;
+      --branco: #FFFFFF;
+      --verde: #1F7A4C;
+      --sombra: 0 10px 30px rgba(20, 45, 59, 0.12);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--creme);
+      color: var(--cinza-texto);
+      line-height: 1.6;
+      font-size: 17px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      background: var(--laranja);
+      color: #FFFFFF;
+      text-align: center;
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 10px 16px;
+      letter-spacing: 0.02em;
+    }
+
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 20px 72px;
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(160deg, var(--azul) 0%, var(--azul-med) 100%);
+      color: #FFFFFF;
+      text-align: center;
+      padding: 46px 24px 52px;
+      border-radius: 0 0 28px 28px;
+      margin: 0 -20px 44px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 14px 36px rgba(20, 45, 59, 0.25);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 85% 15%, rgba(232, 93, 4, 0.28), transparent 48%);
+      pointer-events: none;
+    }
+
+    .hero > * { position: relative; z-index: 1; }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: #FFD166;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.8rem, 5.2vw, 2.6rem);
+      line-height: 1.15;
+      font-weight: 900;
+      color: #FFFFFF;
+      margin: 0 auto 16px;
+      max-width: 19ch;
+    }
+
+    .hero h1 span {
+      color: #FFD166;
+    }
+
+    .hero .sub {
+      font-size: 1.12rem;
+      line-height: 1.5;
+      color: #F4F7F9;
+      font-weight: 500;
+      max-width: 44ch;
+      margin: 0 auto 14px;
+    }
+
+    .hero .tag {
+      font-size: 0.98rem;
+      color: #FFD166;
+      font-weight: 700;
+      margin-bottom: 26px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--laranja);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 1.08rem;
+      text-decoration: none;
+      padding: 16px 32px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 8px 22px rgba(232, 93, 4, 0.45);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--laranja-hover);
+      transform: translateY(-2px);
+    }
+
+    .price-box {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 10px 18px;
+      border-radius: 12px;
+      text-align: left;
+    }
+
+    .price-box .small {
+      display: block;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #FFD166;
+      font-weight: 800;
+    }
+
+    .price-box .old-price {
+      font-size: 0.92rem;
+      color: #C7D6DF;
+      text-decoration: line-through;
+      margin-right: 6px;
+      font-weight: 600;
+    }
+
+    .price-box .val {
+      font-size: 1.5rem;
+      font-weight: 900;
+      color: #FFFFFF;
+      line-height: 1.1;
+    }
+
+    .price-box .limit {
+      display: block;
+      font-size: 0.76rem;
+      color: #DCE6EC;
+      margin-top: 2px;
+    }
+
+    .offer-old {
+      font-size: 1.15rem;
+      color: #8A949A;
+      text-decoration: line-through;
+      font-weight: 700;
+      margin-top: 12px;
+    }
+
+    .offer-promo-tag {
+      display: inline-block;
+      background: #E6F7EE;
+      color: var(--verde);
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-top: 4px;
+    }
+
+    .hero .micro {
+      font-size: 0.88rem;
+      color: #D7E3EA;
+      margin-top: 6px;
+    }
+
+    /* SECTIONS */
+    section { margin-bottom: 44px; }
+
+    h2 {
+      font-size: clamp(1.38rem, 3.8vw, 1.75rem);
+      font-weight: 900;
+      color: var(--azul);
+      margin-bottom: 14px;
+      line-height: 1.22;
+    }
+
+    h3 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--azul);
+      margin: 22px 0 10px;
+    }
+
+    p {
+      margin-bottom: 13px;
+      color: var(--cinza-texto);
+    }
+
+    strong { color: var(--azul); }
+
+    .card {
+      background: var(--branco);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: var(--sombra);
+      border: 1px solid rgba(20, 45, 59, 0.07);
+    }
+
+    .card-alert {
+      background: #FFF6EA;
+      border: 2px solid var(--laranja);
+    }
+
+    .card-dark {
+      background: var(--azul);
+      color: #FFFFFF;
+      border-radius: 18px;
+      padding: 26px 24px;
+      box-shadow: var(--sombra);
+    }
+
+    .card-dark h3, .card-dark strong { color: #FFD166; }
+    .card-dark p { color: #EFF4F7; }
+
+    .formula {
+      font-family: ui-monospace, "Cascadia Code", monospace;
+      background: var(--azul);
+      color: #FFD166;
+      padding: 16px;
+      border-radius: 12px;
+      font-size: 1rem;
+      font-weight: 700;
+      text-align: center;
+      margin: 14px 0;
+    }
+
+    ul, ol {
+      margin: 10px 0 16px 1.25em;
+      color: var(--cinza-texto);
+    }
+
+    li { margin-bottom: 8px; }
+
+    .pain-list {
+      list-style: none;
+      margin-left: 0;
+    }
+
+    .pain-list li {
+      position: relative;
+      padding-left: 28px;
+      margin-bottom: 10px;
+    }
+
+    .pain-list li::before {
+      content: "✕";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--laranja);
+      font-weight: 900;
+    }
+
+    .check-list {
+      list-style: none;
+      margin-left: 0;
+    }
+
+    .check-list li {
+      position: relative;
+      padding-left: 28px;
+      margin-bottom: 10px;
+    }
+
+    .check-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--verde);
+      font-weight: 900;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 18px 0;
+    }
+
+    @media (max-width: 580px) {
+      .grid-3 { grid-template-columns: 1fr; }
+      .hero { padding: 36px 18px 44px; }
+    }
+
+    .stat {
+      background: var(--branco);
+      border-radius: 14px;
+      padding: 18px 14px;
+      text-align: center;
+      box-shadow: var(--sombra);
+      border-top: 4px solid var(--laranja);
+    }
+
+    .stat .num {
+      font-size: 2rem;
+      font-weight: 900;
+      color: var(--laranja);
+      line-height: 1;
+    }
+
+    .stat .label {
+      font-size: 0.88rem;
+      color: var(--cinza-suave);
+      margin-top: 6px;
+      font-weight: 600;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 12px;
+      font-size: 0.96rem;
+      background: var(--branco);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--sombra);
+    }
+
+    th, td {
+      padding: 13px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--bege);
+    }
+
+    th {
+      background: var(--azul);
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    tr:last-child td { border-bottom: none; }
+    tr:nth-child(even) td { background: #FBF6EE; }
+
+    .receive-item {
+      display: flex;
+      gap: 14px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--bege);
+    }
+
+    .receive-item:last-child { border-bottom: none; }
+
+    .num-badge {
+      flex-shrink: 0;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--laranja);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+
+    .receive-item h4 {
+      font-size: 1.02rem;
+      margin-bottom: 4px;
+      color: var(--azul);
+    }
+
+    .receive-item p {
+      font-size: 0.94rem;
+      margin: 0;
+      color: var(--cinza-suave);
+    }
+
+    blockquote {
+      background: var(--branco);
+      border-left: 5px solid var(--laranja);
+      padding: 20px 22px;
+      margin: 16px 0;
+      border-radius: 0 14px 14px 0;
+      font-size: 1.14rem;
+      font-weight: 800;
+      color: var(--azul);
+      box-shadow: var(--sombra);
+    }
+
+    .note {
+      font-size: 0.9rem;
+      color: var(--cinza-suave);
+      background: #EFE7D8;
+      padding: 13px 16px;
+      border-radius: 10px;
+      margin-top: 12px;
+    }
+
+    /* OFERTA */
+    .offer-card {
+      background: var(--branco);
+      border: 3px solid var(--laranja);
+      border-radius: 22px;
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: 0 16px 40px rgba(232, 93, 4, 0.16);
+    }
+
+    .offer-kicker {
+      display: inline-block;
+      background: #FFF0E0;
+      color: var(--laranja);
+      font-weight: 800;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .offer-price {
+      font-size: 2.8rem;
+      font-weight: 900;
+      color: var(--azul);
+      line-height: 1.1;
+      margin: 14px 0 6px;
+    }
+
+    .offer-sub {
+      font-size: 0.95rem;
+      color: var(--verde);
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .placeholder {
+      background: #FFF3CD;
+      color: #7A5A00;
+      border: 1px dashed #D39E00;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      display: inline-block;
+    }
+
+    /* FAQ */
+    .faq details {
+      background: var(--branco);
+      border-radius: 12px;
+      padding: 15px 18px;
+      margin-bottom: 10px;
+      box-shadow: var(--sombra);
+    }
+
+    .faq summary {
+      font-weight: 800;
+      color: var(--azul);
+      cursor: pointer;
+      list-style: none;
+    }
+
+    .faq summary::-webkit-details-marker { display: none; }
+
+    .faq summary::before {
+      content: "+ ";
+      color: var(--laranja);
+      font-weight: 900;
+    }
+
+    .faq details[open] summary::before { content: "− "; }
+
+    .faq details p {
+      margin-top: 10px;
+      margin-bottom: 0;
+      font-size: 0.95rem;
+    }
+
+    /* CTA FINAL */
+    .cta-box {
+      background: linear-gradient(160deg, var(--azul) 0%, var(--azul-med) 100%);
+      color: #FFFFFF;
+      text-align: center;
+      padding: 40px 24px;
+      border-radius: 22px;
+      box-shadow: var(--sombra);
+    }
+
+    .cta-box h2 { color: #FFFFFF; margin-bottom: 12px; }
+    .cta-box p { color: #EFF4F7; max-width: 42ch; margin: 0 auto 14px; }
+    .cta-box .big-price {
+      font-size: 2rem;
+      font-weight: 900;
+      color: #FFD166;
+      margin: 12px 0 18px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--cinza-suave);
+      padding: 26px 0 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    OFERTA DE LANÇAMENTO POR TEMPO LIMITADO · DE R$ 43,90 POR R$ 32,90 · 60 QUADRADINHOS POR RECEITA
+  </div>
+
+  <div class="wrap">
+
+    <!-- HERO -->
+    <header class="hero">
+      <div class="badge">Ebook prático · 12 páginas · Acesso imediato</div>
+      <h1>Pare de só pensar em renda extra. <span>Fature com 1 domingo na cozinha.</span></h1>
+      <p class="sub">
+        O guia direto ao ponto para fazer, embalar, precificar e vender Palha Italiana de Leite Ninho em casa — usando ingredientes comuns e sem gastar com equipamento caro.
+      </p>
+      <p class="tag">Receita validada por quem já vendeu + conta exata do lucro</p>
+
+      <div class="hero-cta-row">
+        <a class="btn" href="#oferta">Quero começar agora por R$ 32,90</a>
+        <div class="price-box">
+          <span class="small">Oferta de lançamento</span>
+          <span class="old-price">De R$ 43,90</span>
+          <span class="val">R$ 32,90</span>
+          <span class="limit">Por tempo limitado</span>
+        </div>
+      </div>
+
+      <p class="micro">Com apenas 1 receita vendida (60 quadradinhos), você já recupera o valor do ebook.</p>
+    </header>
+
+    <!-- GANCHO -->
+    <section>
+      <h2>Você não precisa de um curso caro para fazer dinheiro em casa. Precisa de um doce que vende fácil.</h2>
+      <p>
+        Todo fim de semana passa e o dinheiro extra continua só na ideia. Enquanto isso, quem vende doce artesanal bem feito fatura o ano inteiro: na hora do cafezinho, no trabalho, na vizinhança e em datas de presente.
+      </p>
+      <p>
+        A maioria trava não porque não sabe cozinhar, mas porque cai nos mesmos erros logo na primeira tentativa:
+      </p>
+
+      <div class="card" style="margin-bottom: 18px;">
+        <ul class="pain-list" style="margin-bottom: 0;">
+          <li><strong>Creme empelotado ou mole demais</strong> na hora de cortar, virando desperdício de ingrediente.</li>
+          <li><strong>Vender sem fazer conta</strong> e descobrir tarde demais que trabalhou de graça.</li>
+          <li><strong>Entregar sem apresentação</strong> e perder a chance de cobrar um valor justo pelo doce artesanal.</li>
+          <li><strong>Ficar esperando o momento perfeito</strong> em vez de testar uma leva simples no domingo.</li>
+        </ul>
+      </div>
+
+      <p>
+        O ebook <strong>Palha Italiana do Hugo</strong> corta esse caminho. Em 12 páginas objetivas, você pega a receita de Leite Ninho pronta, os 5 macetes para acertar de primeira, o formato certo de embalagem e a fórmula de lucro para colocar dinheiro no bolso já na primeira venda.
+      </p>
+    </section>
+
+    <!-- O QUE É O EBOOK -->
+    <section>
+      <h2>O que é o Palha Italiana do Hugo</h2>
+      <div class="card">
+        <p>
+          É um <strong>guia prático de 12 páginas</strong> criado para quem quer começar um pequeno negócio de doces em casa, com pouco investimento e sem comprar batedeira profissional ou forno industrial.
+        </p>
+        <ul class="check-list" style="margin-bottom: 12px;">
+          <li><strong>Receita de Leite Ninho</strong> com ingredientes que você encontra em qualquer mercado.</li>
+          <li><strong>Passo a passo sem erro</strong> para o creme ficar liso, sem pelotas, e com corte limpo no dia seguinte.</li>
+          <li><strong>Modelo de embalagem</strong> (quadradinhos 2 × 2 cm, saquinho kraft laminado e versões para presente).</li>
+          <li><strong>Planilha mental de lucro</strong> para nunca vender no prejuízo.</li>
+          <li><strong>Plano de ação em 4 passos</strong> para fazer sua primeira leva e vender para quem já está perto de você.</li>
+        </ul>
+        <p style="margin-bottom: 0;">
+          Sem enrolação nem teoria vazia. Como o Hugo resume: <em>“Domingo: dia oficial de botar a mão na massa haha.”</em>
+        </p>
+      </div>
+    </section>
+
+    <!-- COMO FUNCIONA O RETORNO -->
+    <section>
+      <h2>Por que R$ 32,90 se pagam já na primeira receita vendida</h2>
+      <p>
+        Aqui não tem promessa mágica. Tem conta simples. Uma única receita rende até <strong>60 quadradinhos de 2 × 2 cm</strong>. Se você fizer duas no mesmo domingo, são <strong>120</strong>. Com três, <strong>180</strong>.
+      </p>
+
+      <div class="grid-3">
+        <div class="stat">
+          <div class="num">60</div>
+          <div class="label">quadradinhos em 1 receita</div>
+        </div>
+        <div class="stat">
+          <div class="num">120</div>
+          <div class="label">em 2 receitas no domingo</div>
+        </div>
+        <div class="stat">
+          <div class="num">180</div>
+          <div class="label">em 3 receitas</div>
+        </div>
+      </div>
+
+      <div class="formula">Lucro por receita = (preço de venda × 60) − custo total</div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Produção</th>
+            <th>Rendimento (2×2 cm)</th>
+            <th>Faturamento</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1 receita</strong></td>
+            <td>60 quadradinhos</td>
+            <td>preço de venda × 60</td>
+          </tr>
+          <tr>
+            <td><strong>2 receitas</strong></td>
+            <td>120 quadradinhos</td>
+            <td>preço de venda × 120</td>
+          </tr>
+          <tr>
+            <td><strong>3 receitas</strong></td>
+            <td>180 quadradinhos</td>
+            <td>preço de venda × 180</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="card card-alert" style="margin-top: 18px;">
+        <h3 style="margin-top: 0;">A lógica que tira o medo de começar</h3>
+        <p>
+          O valor normal do ebook é <del>R$ 43,90</del>, mas no lançamento você garante por <strong>R$ 32,90 (por tempo limitado)</strong>. Ao vender <strong>uma única receita inteira</strong> (60 quadradinhos avulsos ou em saquinhos), você já recupera esse investimento e fica com a receita, o método e a fórmula para lucrar todas as semanas.
+        </p>
+        <p style="margin-bottom: 0;">
+          O guia não chuta um preço pronto porque cada cidade tem um custo de mercado. Ele te ensina a somar os ingredientes, dividir por 60, pesquisar os preços da sua região, testar com amigos e família e definir seu preço com margem real.
+        </p>
+      </div>
+
+      <h3>Como aumentar o valor de cada venda</h3>
+      <ul>
+        <li>Comece vendendo <strong>quadradinhos avulsos</strong> ou em <strong>saquinhos</strong> para amigos, família e colegas.</li>
+        <li>A palha italiana é a <strong>companheira oficial do cafezinho</strong>: quem prova uma vez, pede de novo.</li>
+        <li>Use <strong>embalagens maiores ou para presente</strong> para subir o ticket. No fim, é a embalagem que transforma o doce em produto.</li>
+      </ul>
+    </section>
+
+    <!-- O QUE VOCÊ RECEBE -->
+    <section>
+      <h2>Tudo o que você recebe dentro do ebook</h2>
+      <div class="card">
+        <div class="receive-item">
+          <div class="num-badge">1</div>
+          <div>
+            <h4>Ingredientes exatos (rende até 60 unidades)</h4>
+            <p>Creme de brigadeiro (leite condensado, creme de leite, Leite Ninho, baunilha e margarina) e base de biscoito maizena + Ninho para empanar.</p>
+          </div>
+        </div>
+        <div class="receive-item">
+          <div class="num-badge">2</div>
+          <div>
+            <h4>Preparo do creme sem pelotas (Parte 1)</h4>
+            <p>5 passos diretos, incluindo o segredo de dissolver o Leite Ninho nos líquidos antes de ligar o fogo.</p>
+          </div>
+        </div>
+        <div class="receive-item">
+          <div class="num-badge">3</div>
+          <div>
+            <h4>Montagem, descanso e corte limpo (Parte 2)</h4>
+            <p>Como misturar o biscoito, forrar a forma para desenformar sem perder pedaços e usar o descanso de um dia para o outro.</p>
+          </div>
+        </div>
+        <div class="receive-item">
+          <div class="num-badge">4</div>
+          <div>
+            <h4>As 5 dicas do Hugo + Dica de Ouro</h4>
+            <p>Os detalhes práticos que separam uma palha italiana firme e bonita de uma massa mole que ninguém compra duas vezes.</p>
+          </div>
+        </div>
+        <div class="receive-item">
+          <div class="num-badge">5</div>
+          <div>
+            <h4>Formato e embalagem que vendem</h4>
+            <p>Quando usar quadradinhos 2 × 2 cm, quando montar versões maiores para presente e como o saquinho kraft laminado valoriza o doce.</p>
+          </div>
+        </div>
+        <div class="receive-item">
+          <div class="num-badge">6</div>
+          <div>
+            <h4>Passo a passo do cálculo de lucro</h4>
+            <p>Custo total da receita, custo por quadradinho, definição do preço de venda e tabela para 1, 2 e 3 receitas.</p>
+          </div>
+        </div>
+        <div class="receive-item">
+          <div class="num-badge">7</div>
+          <div>
+            <h4>História real de quem começou do zero</h4>
+            <p>Como o Hugo começou em casa num domingo, sem planejar virar negócio, e validou a receita vendendo de verdade.</p>
+          </div>
+        </div>
+        <div class="receive-item">
+          <div class="num-badge">8</div>
+          <div>
+            <h4>A marca por trás do urso</h4>
+            <p>Como construir uma identidade simples que faz o cliente lembrar do seu doce e recomendar para outras pessoas.</p>
+          </div>
+        </div>
+        <div class="receive-item">
+          <div class="num-badge">9</div>
+          <div>
+            <h4>Seus 4 primeiros passos</h4>
+            <p>Checklist prático: fazer a primeira receita, testar e ajustar, definir embalagem e preço, e fechar as primeiras vendas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE O AUTOR -->
+    <section>
+      <h2>Não é teoria de internet. É receita testada na prática.</h2>
+      <p>
+        Hugo começou <strong>do zero, em casa, num domingo</strong>, sem estrutura profissional. Fez a receita de Leite Ninho, cortou em quadradinhos de 2 × 2 cm e embalou em <strong>saquinhos kraft laminados</strong>.
+      </p>
+      <blockquote>
+        “Em 3 meses eu já havia vendido 150 embalagens e faturei R$ 1.500,00.”
+      </blockquote>
+      <div class="note">
+        <strong>Transparência:</strong> esse foi o resultado pessoal do autor no começo. Não é garantia de que você terá o mesmo faturamento. Seus números dependem do custo dos ingredientes na sua cidade, do preço que você cobrar e da frequência das suas vendas.
+      </div>
+    </section>
+
+    <!-- OFERTA -->
+    <section id="oferta">
+      <div class="offer-card">
+        <div class="offer-kicker">Oferta de lançamento · Por tempo limitado</div>
+        <h2 style="margin-bottom: 6px;">Ebook Palha Italiana do Hugo</h2>
+        <p style="color: var(--cinza-suave); margin-bottom: 18px;">
+          Guia prático de 12 páginas · Receita de Leite Ninho + modelo de negócio
+        </p>
+
+        <ul class="check-list" style="text-align: left; display: inline-block; margin-bottom: 16px;">
+          <li>Ebook completo em PDF (acesso imediato)</li>
+          <li>Receita que rende até 60 quadradinhos (2 × 2 cm)</li>
+          <li>5 dicas para acertar de primeira + segredo do corte</li>
+          <li>Dicas de embalagem: saquinhos kraft, apresentações individuais e opções para presente.</li>
+          <li>Fórmula simples de custo, preço e lucro</li>
+          <li>Plano de 4 passos para as primeiras vendas</li>
+        </ul>
+
+        <div class="offer-old">De R$ 43,90</div>
+        <div class="offer-price" style="margin-top: 2px;">R$ 32,90</div>
+        <div class="offer-promo-tag">Preço promocional de lançamento (por tempo limitado)</div>
+        <div class="offer-sub" style="margin-top: 10px;">Uma única receita vendida já paga o ebook</div>
+
+        <a class="btn" href="[LINK DE COMPRA]">Quero meu ebook por R$ 32,90</a>
+
+        <p style="font-size: 0.88rem; color: var(--cinza-suave); margin-top: 14px; margin-bottom: 6px;">
+          Leitura imediata no celular, tablet ou computador.
+        </p>
+        <p style="font-size: 0.8rem; color: #8A8A8A; margin-bottom: 0;">
+          Link do botão: <span class="placeholder">[LINK DE COMPRA]</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+      <h2>Perguntas frequentes</h2>
+
+      <details>
+        <summary>Preciso comprar algum equipamento caro para começar?</summary>
+        <p>Não. Você faz tudo com panela, fogão, geladeira e utensílios que já tem em casa.</p>
+      </details>
+
+      <details>
+        <summary>Os ingredientes são fáceis de encontrar?</summary>
+        <p>Sim. Leite condensado, creme de leite, Leite Ninho, biscoito maizena, baunilha e margarina — tudo de supermercado comum.</p>
+      </details>
+
+      <details>
+        <summary>Quanto rende uma receita?</summary>
+        <p>Até <strong>60 quadradinhos de 2 × 2 cm</strong>. Duas receitas rendem 120; três rendem 180.</p>
+      </details>
+
+      <details>
+        <summary>O ebook me diz exatamente quanto cobrar?</summary>
+        <p>Ele ensina a fórmula completa para calcular seu custo por unidade e seu lucro. Você pesquisa os preços da sua região e testa com amigos e família antes de escalar.</p>
+      </details>
+
+      <details>
+        <summary>Em quanto tempo consigo produzir a primeira leva?</summary>
+        <p>Você prepara a massa em um domingo e deixa descansar na geladeira de um dia para o outro. No dia seguinte, corta, empana no Leite Ninho e embala.</p>
+      </details>
+
+      <details>
+        <summary>É garantido que vou faturar R$ 1.500 em 3 meses?</summary>
+        <p>Não. Esse foi o resultado pessoal do Hugo (150 embalagens vendidas em 3 meses). O seu resultado depende do seu custo local, preço de venda e esforço para divulgar e vender.</p>
+      </details>
+    </section>
+
+    <!-- FECHAMENTO -->
+    <section>
+      <div class="cta-box">
+        <h2>O próximo domingo pode ser igual a todos os outros — ou o dia da sua primeira venda.</h2>
+        <p>
+          Você já tem a cozinha. Os ingredientes estão no mercado. Falta só a receita certa, a embalagem certa e a conta na ponta do lápis.
+        </p>
+        <p style="font-size: 0.95rem; color: #C7D6DF; text-decoration: line-through; margin-bottom: 2px;">De R$ 43,90</p>
+        <div class="big-price" style="margin-top: 0; margin-bottom: 6px;">Por R$ 32,90</div>
+        <p style="font-size: 0.88rem; color: #FFD166; font-weight: 700; margin-bottom: 18px;">Oferta de lançamento por tempo limitado</p>
+        <a class="btn" href="[LINK DE COMPRA]">Garantir o ebook por R$ 32,90</a>
+        <p style="margin-top: 18px; font-size: 0.94rem; margin-bottom: 0;">
+          <strong>Uma receita. 60 chances de faturar.</strong><br>
+          Bota a mão na massa.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      Palha Italiana do Hugo · Ebook de receita e renda extra em casa<br>
+      Resultados variam conforme custos locais, preço praticado e dedicação nas vendas.
+    </footer>
+
+  </div>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"f0f03d0605bf45f1a3b17cf7d5e6861f","spa":2}' crossorigin="anonymous"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"f0f03d0605bf45f1a3b17cf7d5e6861f","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
